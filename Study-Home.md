@@ -7,5 +7,9 @@
 [basic_of_python](https://github.com/gscit/pytorch_tutorial/blob/master/basic_of_python.ipynb) 이 업로드 되었습니다. 
 
 ## 과제가 생성되었습니다.
-기한은 없습니다만.... ^_^
-[assignment1](https://github.com/gscit/pytorch_tutorial/wiki/assignment1)
+
+[assignment1](https://github.com/gscit/pytorch_tutorial/wiki/assignment1) : 기한은 따로 없습니다
+
+### NOTICE 
+webpage 개발자를 찾습니다 ㅠ_ㅠ 
+[http://gscit.github.io](http://gscit.github.io)를 꾸며주세요
