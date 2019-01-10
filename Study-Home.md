@@ -13,3 +13,10 @@
 ### NOTICE 
 webpage 개발자를 찾습니다 ㅠ_ㅠ 
 [http://gscit.github.io](http://gscit.github.io)를 꾸며주세요
+
+#### ETC
+참고하시면 좋은 영상 및 사이트 알려드립니다. 
+
+1. logistic classficiation : [https://youtu.be/PIjno6paszY](https://youtu.be/PIjno6paszY)
+2. cost function : [https://youtu.be/6vzchGYEJBc](https://youtu.be/6vzchGYEJBc)
+3. pytorch 한글 튜토리얼 : [https://tutorials.pytorch.kr/](https://tutorials.pytorch.kr/)
