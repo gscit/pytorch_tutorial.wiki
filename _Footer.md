@@ -1,1 +1,0 @@
-Jureeseok(석주리)
