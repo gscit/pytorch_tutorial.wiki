@@ -9,7 +9,7 @@
 [basic_of_python](https://github.com/gscit/pytorch_tutorial/blob/master/basic_of_python.ipynb) 이 업로드 되었습니다. 
 
 ## 과제가 생성되었습니다.
-[assignment1](https://github.com/gscit/pytorch_tutorial/wiki/assignment1) : 기한은 따로 없습니다
+[assignment1](https://github.com/gscit/pytorch_tutorial/wiki/assignment1) : 기한은 따로 없습니다  
 [assignment2](https://github.com/gscit/pytorch_tutorial/wiki/assignment2) : 기한은 따로 없습니다
 
 ### NOTICE 
